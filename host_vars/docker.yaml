@@ -1,3 +1,5 @@
+---
+
 # Container Config dirs
 ha_config_dir: "{{ docker_dir }}/homeassistant/config"
 le_config_dir: "{{ docker_dir }}/letsencrypt/config"
