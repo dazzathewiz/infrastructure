@@ -5,7 +5,7 @@ all_node_network_vlan: 901
 
 # Master Nodes
 master_node_name: "k3smaster"
-master_node_memory: 4096
+master_node_memory: 8192
 master_node_cpu: 2
 master_node_disk_increase: 16
 master_node_storage: "ceph-vm"
